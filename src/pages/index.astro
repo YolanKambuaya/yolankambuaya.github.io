@@ -2,56 +2,56 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import HorizontalCard from "../components/HorizontalCard.astro";
 import { getCollection } from "astro:content";
-import createSlug from "../lib/createSlug"
+import createSlug from "../lib/createSlug";
 
-const posts = (await getCollection("blog")).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const posts = (await getCollection("blog")).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
 
 const last_posts = posts.slice(0, 3);
 ---
 
 <BaseLayout sideBarActiveItemID="home">
   <div class="pb-12 mt-5">
-    <div class="text-xl py-1">Halo semuanya </div>
+    <div class="text-xl py-1">Halo semuanya 👋</div>
     <div class="text-5xl font-bold">Yolanita Kambuaya</div>
-    <div class="text-3xl py-3 font-bold">Mahasiswa </div>
+    <div class="text-3xl py-3 font-bold">Mahasiswa Statistika — Universitas Cenderawasih</div>
     <div class="py-2">
       <text class="text-lg">
-     </b>Selamat datang di website profil pribadi saya! Saya Yolanita Kambuaya, seorang pelajar/mahasiswa yang sedang belajar membuat website dan portofolio digital.
+        Selamat datang di website profil dan portofolio pribadi saya! Saya Yolanita Kambuaya, mahasiswa Statistika Universitas Cenderawasih yang sedang belajar pengolahan data, analisis statistik, dan pengembangan web.
       </text>
     </div>
     <div class="mt-8">
-      <a class="btn" href="https://twitter.com/manuelernestog" target="_blank"> Let's connect!</a>
-      <a href="https://github.com/manuelernestog/astrofy" target="_blank" class="btn btn-outline ml-5">
-        Get This template
-      </a>
+      <a class="btn" href="https://github.com/YolanKambuaya" target="_blank">GitHub Saya</a>
     </div>
   </div>
 
   <div>
-    <div class="text-3xl w-full font-bold mb-2">My last projects {"</>"}</div>
+    <div class="text-3xl w-full font-bold mb-2">Proyek & Catatan Terbaru {"</>"}</div>
   </div>
 
   <HorizontalCard
-    title="Demo Project 1"
+    title="Website Portofolio Pribadi"
     img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-    url="#"
-    badge="NEW"
+    desc="Membangun dan men-deploy website portofolio pribadi menggunakan Astro dan GitHub Pages."
+    url="https://yolankambuaya.github.io"
+    target="_blank"
+    badge="BARU"
   />
   <div class="divider my-0"></div>
   <HorizontalCard
-    title="Demo Project 2"
+    title="Eksplorasi & Analisis Data Statistika"
     img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    desc="Kumpulan latihan pengolahan data, visualisasi, dan penerapan metode statistika selama kuliah di Universitas Cenderawasih."
     url="#"
   />
   <div class="divider my-0"></div>
   <HorizontalCard
-    title="Demo Project 3"
+    title="Catatan Belajar Pemrograman & Data"
     img="/post_img.webp"
-    desc="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+    desc="Rangkuman materi kuliah, latihan kode, dan eksperimen mandiri seputar data dan teknologi web."
     url="#"
-    badge="FOSS"
+    badge="BELAJAR"
   />
 
   <div>
